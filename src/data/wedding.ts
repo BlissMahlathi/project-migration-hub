@@ -62,19 +62,31 @@ export const matrimonial: ProgramGroup = {
   items: [
     {
       num: "1.1",
-      title: "Guest Arrival & Seating",
+      title: "Opening Prayer: Pastor T Sibara",
+    },
+    {
+      num: "1.2",
+      title: "Welcome & Purpose of the Day: Mr Netshifhefhe",
       note: "\u201CA celebration of love, unity, and the joining of two families and two hearts\u201D",
     },
-    { num: "1.2", title: "Arrival of the Bride & Groom" },
     {
       num: "1.3",
+      title: "Arrival of the Bride & Groom",
+    },
+    {
+      num: "1.4",
       title: "Word by Pastor T Sibara",
       note: "\u201CA Blessing of Union & Exhortation\u201D",
     },
     {
-      num: "1.4",
+      num: "1.5",
       title: "Exchange of Vows and Rings",
       note: "\u201CSacred Vows & Exchange of Rings\u201D",
+    },
+    {
+      num: "1.6",
+      title: "Announcement: Wedding Coordinators",
+      lines: ["Mrs Mapule Muzanya & Mrs Nhlamulo Mulamula"],
     },
   ],
 };
@@ -83,46 +95,47 @@ export const receptionGroups: ProgramGroup[] = [
   {
     heading: "Wedding Reception",
     items: [
-      { num: "2.1", title: "Opening Prayer" },
-      { num: "2.2", title: "Welcome of Guests & Purpose of the Day" },
       {
-        num: "2.3",
+        num: "2.1",
+        title: "Welcome of Guests: Mrs N Mashaba",
+      },
+      {
+        num: "2.2",
         title: "Grand Entrance of the Bride & Groom",
         note: "\u201CPresentation of Mr & Mrs Mashapha\u201D",
       },
       {
+        num: "2.3",
+        title: "Well Wishes by Friends",
+        note: "\u201CMessages of Love from Friends\u201D",
+        lines: [
+          "Mrs Hlali Mbhanyele & Ms Phindi Mkhabela",
+          "Mr Todani Makhuvha & Mr Assad Mafunisa",
+        ],
+      },
+      {
         num: "2.4",
-        title: "Word by Church Representative",
-        note: "\u201CExhortation & Blessing to the Couple\u201D: Pastor Baloyi from Full Gospel",
+        title: "Messages from the Siblings",
+        note: "\u201CWords of wisdom & blessings from our Siblings\u201D",
+        lines: [
+          "Mr J Mulamula & Anza AND Mrs M Muzanya & Dr V Muthambi",
+        ],
       },
       {
         num: "2.5",
-        title: "Speeches & Messages from the Families",
+        title: "Welcome to Mr & Mrs World (Fatherland & Motherland)",
+        note: "\u201CWelcome to the World of Mr & Mrs\u201D",
         lines: [
-          "\u201CWords of Wisdom & Blessings from our Parents\u201D: Muhulu Gezani / Boti Magezi & Dr Mashapha & Wife",
-          "\u201CWords of Wisdom & Blessings from our Siblings\u201D: Boti Japhta / Anza and Mapule / Dr V Muthambi",
+          "Mr & Mrs Shivambu Noel AND Mr M.R & Mrs P Nxumalo",
         ],
       },
       {
         num: "2.6",
-        title: "Well Wishes by Friends",
-        note: "\u201CMessages of Love from Friends\u201D",
-        lines: ["Hlalisile & Phindile", "Todani & Thivha"],
-      },
-      {
-        num: "2.7",
-        title: "Welcome to Mr & Mrs World",
-        lines: [
-          "\u201CWelcome to the World of Mr & Mrs\u201D: Sibara & Ses Cate (Mr & Mrs Chauke) AND Mapule & TV (Mr & Mrs Muzanya) — or Dr Masindi & Dr Neo (Mr & Mrs Muthambi)",
-        ],
-      },
-      {
-        num: "2.7",
-        title: "Cake Cutting & Toast",
+        title: "Cake Cutting & Toast: Aunt Terresa Nxumalo & Mrs V Chauke",
         note: "\u201CThe Sweet Beginning: Cutting of the Cake & Toast to the Newlyweds\u201D",
       },
       {
-        num: "2.8",
+        num: "2.7",
         title: "Floor Open for the Groom & Bride",
         note: "\u201CSpecial Dance Dedication\u201D",
       },
@@ -133,20 +146,29 @@ export const receptionGroups: ProgramGroup[] = [
     items: [
       {
         num: "3.1",
-        title: "Tsonga Traditional Handover",
+        title: "Tsonga Traditional Handover: Mr Mulamula E",
         note: "\u201CKu handover makoti: The Formal Handover of the Bride\u201D",
         lines: [
-          "Change of matrimonial clothes to Xitsonga outfit",
+          "(Change of matrimonial clothes to Xitsonga outfit)",
           "The Mulamula Family presents Mpho to the Mashapha Family",
         ],
       },
       {
         num: "3.2",
-        title: "Welcoming into the Venda Family",
+        title:
+          "Welcoming into the Venda Family: Makhadzi MR Nemadzhilili, Makhadzi M Khwashaba & Makhadzi V Makhwathane",
         note: "\u201CU tanganedza Makoti: Welcoming the Bride\u201D",
         lines: [
           "The Mashapha Family welcomes Mpho with love and blessings",
-          "Change of Xitsonga outfit to Tshivenda outfit as a resemblance of transitioning",
+          "(Change of Xitsonga outfit to Tshivenda outfit as a resemblance of transitioning)",
+        ],
+      },
+      {
+        num: "3.3",
+        title: "Messages from Parents",
+        note: "\u201CWords of Wisdom & Blessings from our Parents\u201D",
+        lines: [
+          "Mhani Ndabezitha Mulamula & Malume Thafeta Shivambu AND Dr RR Mashapha & Wife",
         ],
       },
     ],
@@ -156,11 +178,27 @@ export const receptionGroups: ProgramGroup[] = [
     items: [
       {
         num: "4.1",
-        title: "Couple's Response",
-        note: "\u201CAppreciation from Mr & Mrs Mashapha (officially)\u201D",
+        title: "Receiving of gifts: Ses Betty Mulamula",
       },
-      { num: "4.2", title: "Vote of Thanks", note: "\u201CAcknowledgements & Gratitude\u201D" },
-      { num: "4.3", title: "Lunch & Dancing" },
+      {
+        num: "4.2",
+        title: "Couple's Response",
+        note: "\u201CAppreciation from Mr & Mrs Mashapha\u201D",
+      },
+      {
+        num: "4.3",
+        title: "Vote of Thanks: Dr Masindi Muthambi",
+        note: "\u201CAcknowledgements & Gratitude\u201D",
+      },
+      {
+        num: "4.4",
+        title: "Announcement: Mrs Manganyi (Ses Nancy)",
+      },
+      {
+        num: "4.5",
+        title: "Closing Prayer: Bishop Nemadzhilili",
+        note: "\u201CJoin us as we celebrate with food, music, and joy\u201D",
+      },
     ],
   },
 ];
@@ -172,43 +210,29 @@ export type MenuSection = {
   items: string[];
 };
 
-export const menuNote =
-  "Sample menu — final dishes to be confirmed by the couple.";
+export const menuNote = "Freshly prepared with love for our celebration.";
 
 export const menu: MenuSection[] = [
   {
     heading: "Starters",
-    items: [
-      "Butternut & ginger soup with fresh rolls",
-      "Caprese skewers with basil drizzle",
-      "Mini bruschetta with chicken liver pâté",
-    ],
+    items: ["Cheesy Dynamite Chicken Bun"],
   },
   {
     heading: "Main Course",
     items: [
-      "Roast lamb with rosemary jus",
-      "Peri-peri grilled chicken",
-      "Beef potjie with pap & chakalaka",
-      "Creamy samp & beans",
-      "Steamed morogo & seasonal vegetables",
+      "Modern Beef Stew",
+      "Crispy Chicken Drums (fried) served with Savory Rice & Pap",
+      "Salad: Beetroot Salad & Coleslaw",
+      "Veggies: Roasted Buttered Butternut & Seasonal Roasted Vegetables",
     ],
   },
   {
     heading: "Desserts",
-    items: [
-      "Classic malva pudding with custard",
-      "Milk tart slices",
-      "Chocolate-dipped strawberries",
-    ],
+    items: ["Malva pudding"],
   },
   {
     heading: "Beverages",
-    items: [
-      "Welcome sparkler (non-alcoholic)",
-      "Freshly squeezed juices & soft drinks",
-      "Tea, coffee & pastries to follow",
-    ],
+    items: ["Water, cool drinks & juice"],
   },
 ];
 

@@ -110,8 +110,8 @@ export function BookChapter() {
                 </h2>
                 <div className="divider-ornament my-4" />
                 <ul className="space-y-2 font-body text-[clamp(0.6rem,1.25vw,0.95rem)] tracking-[0.18em] text-foreground/80 uppercase">
-                  <li>I · Our Love Story</li>
-                  <li>II · The Order of the Day</li>
+                  <li>I · The Order of the Day</li>
+                  <li>II · Our Love Story</li>
                   <li>III · The Menu</li>
                 </ul>
               </div>

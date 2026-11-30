@@ -175,9 +175,8 @@ function Index() {
     <main className="bg-background">
       <Cover />
       <BookChapter />
-      <StoryBook />
 
-      {/* THE PROGRAMME */}
+      {/* CHAPTER 1: THE PROGRAMME */}
       <section
         id="programme"
         className="relative overflow-hidden bg-foreground py-20 sm:py-28"
@@ -192,7 +191,7 @@ function Index() {
         <div className="relative mx-auto max-w-6xl px-6">
           <Reveal className="text-center">
             <p className="font-body text-[0.65rem] tracking-[0.5em] text-accent uppercase">
-              Chapter Two
+              Chapter One
             </p>
             <h2 className="mt-3 font-display text-4xl tracking-[0.08em] text-secondary sm:text-5xl">
               THE ORDER OF THE DAY
@@ -209,7 +208,7 @@ function Index() {
           <div className="mt-14 grid gap-8 lg:grid-cols-2">
             <Reveal>
               <ProgramCard label="Part I" group={matrimonial}>
-                <div className="mt-8 hidden rounded-2xl border border-accent/40 bg-accent/10 px-5 py-4 text-center">
+                <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 px-5 py-4 text-center">
                   <p className="font-display text-lg tracking-[0.12em] text-accent">
                     {ceremonyBanner}
                   </p>
@@ -243,7 +242,10 @@ function Index() {
         </div>
       </section>
 
-      {/* THE MENU */}
+      {/* CHAPTER 2: OUR LOVE STORY */}
+      <StoryBook />
+
+      {/* CHAPTER 3: THE MENU */}
       <section id="menu" className="relative isolate overflow-hidden bg-background py-20 sm:py-28">
         <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
           <img

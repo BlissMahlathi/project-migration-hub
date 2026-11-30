@@ -101,7 +101,7 @@ export function StoryBook() {
             <div className="book-page book-page-left">
               <div className="flex h-full flex-col items-center justify-center px-[8%] text-center">
                 <p className="font-body text-[clamp(0.5rem,1vw,0.75rem)] tracking-[0.4em] text-muted-foreground uppercase">
-                  Chapter One
+                  Chapter Two
                 </p>
                 <h2 className="mt-2 font-display text-[clamp(1.2rem,3vw,2.4rem)] text-foreground">
                   OUR LOVE STORY
@@ -133,7 +133,7 @@ export function StoryBook() {
                   {todayNote.toast}
                 </p>
                 <p className="mt-5 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase">
-                  The order of the day awaits
+                  The menu awaits
                 </p>
               </div>
             </div>
@@ -216,7 +216,7 @@ export function StoryBook() {
                 {todayNote.toast}
               </p>
               <p className="mt-4 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase">
-                The order of the day awaits
+                The menu awaits
               </p>
             </div>
 
@@ -255,7 +255,7 @@ export function StoryBook() {
         </div>
 
         <p className="absolute bottom-10 left-1/2 z-20 w-max -translate-x-1/2 text-center font-body text-xs tracking-[0.4em] text-secondary/60 uppercase">
-          The order of the day follows
+          The menu follows
         </p>
       </div>
     </section>
