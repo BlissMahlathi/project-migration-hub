@@ -20,6 +20,73 @@ const TOTAL = FIRST_FLIP + N * STEP + TAIL;
 
 const turnStart = (k: number) => FIRST_FLIP + k * STEP;
 
+function ChapterParagraphs({
+  paragraphs,
+  className,
+}: {
+  paragraphs: string[];
+  className: string;
+}) {
+  return (
+    <div className={className}>
+      {paragraphs.map((paragraph, pi) => (
+        <p key={pi} className={pi === 0 ? "story-text" : undefined}>
+          {paragraph}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+function EpilogueContent({ mobile = false }: { mobile?: boolean }) {
+  return (
+    <>
+      <p className="font-body text-[0.55rem] tracking-[0.35em] text-muted-foreground uppercase">
+        {todayNote.heading}
+      </p>
+      <p
+        className={
+          mobile
+            ? "mt-1.5 font-display text-xl text-foreground"
+            : "mt-1.5 font-display text-[clamp(0.95rem,2.2vw,1.65rem)] leading-tight text-foreground"
+        }
+      >
+        {todayNote.title}
+      </p>
+      <div className={mobile ? "divider-ornament my-2.5" : "divider-ornament my-3"} />
+      <div
+        className={
+          mobile
+            ? "space-y-2 font-body text-[0.74rem] leading-[1.6] font-light text-muted-foreground"
+            : "space-y-2 font-body text-[clamp(0.52rem,0.95vw,0.75rem)] leading-[1.58] font-light text-muted-foreground"
+        }
+      >
+        {todayNote.paragraphs.map((paragraph, pi) => (
+          <p key={pi}>{paragraph}</p>
+        ))}
+      </div>
+      <p
+        className={
+          mobile
+            ? "mt-3 font-script text-xl leading-snug text-primary"
+            : "mt-3.5 font-script text-[clamp(0.95rem,2vw,1.5rem)] leading-snug text-primary"
+        }
+      >
+        {todayNote.toast}
+      </p>
+      <p
+        className={
+          mobile
+            ? "mt-3.5 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase"
+            : "mt-4 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase"
+        }
+      >
+        The menu awaits
+      </p>
+    </>
+  );
+}
+
 export function StoryBook() {
   const sectionRef = useRef<HTMLElement>(null);
   const leafRefs = useRef<Array<HTMLDivElement | null>>([]);
@@ -118,23 +185,8 @@ export function StoryBook() {
 
             {/* Base right page — revealed after the last page turns */}
             <div className="book-page book-page-right">
-              <div className="flex h-full flex-col items-center justify-center px-[9%] text-center">
-                <p className="font-body text-[0.55rem] tracking-[0.4em] text-muted-foreground uppercase">
-                  {todayNote.heading}
-                </p>
-                <p className="mt-2 font-display text-[clamp(1rem,2.4vw,1.8rem)] text-foreground">
-                  {todayNote.date}
-                </p>
-                <div className="divider-ornament my-4" />
-                <p className="font-body text-[clamp(0.55rem,1.1vw,0.8rem)] leading-relaxed font-light text-muted-foreground">
-                  {todayNote.body}
-                </p>
-                <p className="mt-4 font-script text-[clamp(1rem,2.2vw,1.7rem)] leading-snug text-primary">
-                  {todayNote.toast}
-                </p>
-                <p className="mt-5 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase">
-                  The menu awaits
-                </p>
+              <div className="flex h-full flex-col items-center justify-center px-[8.5%] py-[6%] text-center">
+                <EpilogueContent />
               </div>
             </div>
 
@@ -149,18 +201,19 @@ export function StoryBook() {
               >
                 {/* Front of the page — the chapter itself */}
                 <div className="story-face story-paper">
-                  <div className="flex h-full flex-col px-[9%] py-[7%]">
-                    <p className="font-body text-[clamp(0.45rem,0.9vw,0.65rem)] tracking-[0.35em] text-accent uppercase">
+                  <div className="flex h-full flex-col px-[8%] py-[5.5%]">
+                    <p className="font-body text-[clamp(0.45rem,0.85vw,0.62rem)] tracking-[0.3em] text-accent uppercase">
                       Chapter {ROMANS[k]} · {chapter.year}
                     </p>
-                    <h3 className="mt-1.5 font-display text-[clamp(1rem,2.4vw,1.9rem)] leading-tight text-foreground">
+                    <h3 className="mt-1 font-display text-[clamp(0.95rem,2.1vw,1.65rem)] leading-tight text-foreground">
                       {chapter.title}
                     </h3>
-                    <div className="divider-ornament mt-3 self-start" />
-                    <p className="story-text mt-4 font-body text-[clamp(0.55rem,1.05vw,0.85rem)] leading-[1.75] font-light text-foreground/85">
-                      {chapter.text}
-                    </p>
-                    <p className="mt-auto pt-3 text-center font-script text-[clamp(0.8rem,1.6vw,1.1rem)] text-accent/70">
+                    <div className="divider-ornament mt-2 self-start" />
+                    <ChapterParagraphs
+                      paragraphs={chapter.paragraphs}
+                      className="mt-2.5 min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-1 font-body text-[clamp(0.52rem,0.92vw,0.74rem)] leading-[1.52] font-light text-foreground/85"
+                    />
+                    <p className="mt-auto pt-2 text-center font-script text-[clamp(0.8rem,1.5vw,1.05rem)] text-accent/70">
                       {k + 1}
                     </p>
                   </div>
@@ -199,25 +252,10 @@ export function StoryBook() {
 
         {/* Mobile: pages lift away one by one */}
         <div className="relative z-10 w-[min(92vw,520px)] md:hidden">
-          <div className="relative h-[72vh] max-h-[640px] overflow-hidden rounded-xl shadow-[0_40px_80px_-30px_oklch(0.1_0.03_50/0.9)]">
-            {/* Base page — today's note, revealed after the last page lifts */}
-            <div className="story-paper absolute inset-0 flex flex-col items-center justify-center rounded-xl px-8 text-center">
-              <p className="font-body text-[0.55rem] tracking-[0.4em] text-muted-foreground uppercase">
-                {todayNote.heading}
-              </p>
-              <p className="mt-2 font-display text-xl text-foreground">
-                {todayNote.date}
-              </p>
-              <div className="divider-ornament my-3" />
-              <p className="font-body text-[0.8rem] leading-relaxed font-light text-muted-foreground">
-                {todayNote.body}
-              </p>
-              <p className="mt-3 font-script text-xl leading-snug text-primary">
-                {todayNote.toast}
-              </p>
-              <p className="mt-4 font-body text-[0.55rem] tracking-[0.35em] text-accent uppercase">
-                The menu awaits
-              </p>
+          <div className="relative h-[74vh] max-h-[660px] overflow-hidden rounded-xl shadow-[0_40px_80px_-30px_oklch(0.1_0.03_50/0.9)]">
+            {/* Base page — Epilogue, revealed after the last page lifts */}
+            <div className="story-paper absolute inset-0 flex flex-col items-center justify-center rounded-xl px-7 py-6 text-center">
+              <EpilogueContent mobile />
             </div>
 
             {storyChapters.map((chapter, k) => (
@@ -235,19 +273,20 @@ export function StoryBook() {
                   width={1024}
                   height={768}
                   loading="lazy"
-                  className="story-image h-[30%] w-full shrink-0 object-contain object-center"
+                  className="story-image h-[25%] w-full shrink-0 object-contain object-center"
                 />
-                <div className="flex min-h-0 flex-1 flex-col px-6 py-4">
-                  <p className="font-body text-[0.5rem] tracking-[0.3em] text-accent uppercase">
+                <div className="flex min-h-0 flex-1 flex-col px-6 py-3.5">
+                  <p className="font-body text-[0.5rem] tracking-[0.28em] text-accent uppercase">
                     Chapter {ROMANS[k]} · {chapter.year}
                   </p>
                   <h3 className="mt-1 font-display text-xl leading-tight text-foreground">
                     {chapter.title}
                   </h3>
                   <div className="divider-ornament mt-2 self-start" />
-                  <p className="mt-2.5 font-body text-[0.68rem] leading-[1.7] font-light text-foreground/85">
-                    {chapter.text}
-                  </p>
+                  <ChapterParagraphs
+                    paragraphs={chapter.paragraphs}
+                    className="mt-2 min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-1 font-body text-[0.68rem] leading-[1.52] font-light text-foreground/85"
+                  />
                 </div>
               </div>
             ))}

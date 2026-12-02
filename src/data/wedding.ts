@@ -15,34 +15,76 @@ export const welcomeMessage = {
 export const openingQuote =
   "Some love stories begin with fireworks. Ours began with recognition.";
 
-export const storyChapters = [
+export type StoryChapter = {
+  year: string;
+  title: string;
+  paragraphs: string[];
+};
+
+export const storyChapters: StoryChapter[] = [
   {
-    year: "2014 — 2015",
-    title: "Friendship",
-    text: "We first saw each other at the University of Pretoria in 2014, strangers in a crowd. A year later, at the University of Venda, fate brought us together again, this time around the same research table. What started as academic collaboration grew into a deep, caring friendship. Two young souls, passionate about career, goals, and life.",
+    year: "The Crossing of Paths",
+    title: "A Story Yet to Be Told",
+    paragraphs: [
+      "Imagine two students, walking through the same university, pursuing similar dreams, completely unaware that somewhere along life's journey, they would become an important part of each other's story.",
+      "That was Tebogo and Mpho.",
+      "Both had once studied at the University of Pretoria, but never crossed paths. Their stories were unfolding independently, their destinations still unknown.",
+      "Then came the University of Venda.",
+      "What seemed like an ordinary meeting became the beginning of an extraordinary friendship. Two individuals, two different journeys, and one unexpected connection.",
+      "Perhaps destiny had always known what they had yet to discover.",
+    ],
   },
   {
-    year: "13 October 2018 · Cape Town",
-    title: "The Turning Point",
-    text: "It all started on a varsity trip. When the sun kissed the moon, an academic trip turned into a date where hearts finally spoke. Tebogo saw more than a friend in Mpho, captivated by her respect for people, love & care for her family, her God-fearing heart and what more of her beauty. Mpho couldn't stop blushing — a friend confessing love, but being enchanted by his patience & care for her, and his outstanding love for kids, they gave love a chance.",
+    year: "The Moment Everything Changed",
+    title: "When Friendship Took a Different Turn",
+    paragraphs: [
+      "It was their final year at university. A Town Planning Conference in Cape Town brought them another opportunity to spend time together.",
+      "But sometimes, the most important moments in life are not announced. They happen quietly, through conversations, laughter and the simple decision to know someone a little better.",
+      "For Tebogo and Mpho, that decision changed everything.",
+      "They began spending more time together, discovering new things about one another and allowing their friendship to evolve.",
+      "What neither could have imagined at the beginning was that this friendship would become the foundation of a lifetime commitment.",
+    ],
   },
   {
-    year: "Sun City · 2021",
-    title: "Cherishable Memory",
-    text: "Love is not without challenges, but ours is a testament, a confidential journey held sacred between us and God. Our love has been tested, stretched, and proven. Sun City 2021 — what we all saw is the joy, our first family vacation, beautifully arranged by Mpho's \u201CBafo\u201D, even using his Masters Bursary fees, a sacrificial love, joined by baby Yoanda. That trip was not just a vacation, it was a sealing statement: We are a family.",
+    year: "The Years That Built Us",
+    title: "More Than a Love Story",
+    paragraphs: [
+      "The years that followed became a story of two people growing side by side.",
+      "Two individuals with ambitions, dreams and aspirations, learning that love is also about celebrating each other's victories and being present for the journey.",
+      "Their friendship became their strength. Their love became their motivation. And their dreams gradually became a shared vision of the future.",
+      "A future with a home to call their own, memories to create and a lifetime of experiences waiting to unfold.",
+      "They were no longer simply dreaming about tomorrow. They were preparing to build it together.",
+    ],
   },
   {
-    year: "Eight years in the making",
-    title: "A Promise Kept",
-    text: "On a beautiful day, laughter, matching outfits, and a table for two — destiny played its part when love asked to stay forever. Chocolate coatings on a white plate: \u201CWill you marry me?\u201D A man on one knee, ring in hand, with words from his soul: \u201CI do this for us, in my own way, just for us.\u201D Tears fell, a joyful YES! After 8 years of friendship, love and unwavering companionship.",
+    year: "The Final Question",
+    title: "Will You Marry Me?",
+    paragraphs: [
+      "Seven years.",
+      "Seven years of friendship, memories, growth and love.",
+      "And then came a day that would become one of the most unforgettable scenes in their story.",
+      "A beautifully arranged setting. Matching outfits. Laughter. A table for two.",
+      "Everything seemed ordinary until a white plate, decorated with chocolate lettering, revealed a question:",
+      "\u201CWill you marry me?\u201D",
+      "The moment stood still.",
+      "Tebogo went down on one knee, ring in hand, with a message that needed no grand speech to make its meaning felt:",
+      "\u201CI do this for us, in my own way, just for us.\u201D",
+      "And then, through tears, happiness and a heart overflowing with emotion, Mpho answered:",
+      "YES!",
+      "The question had been asked. The promise had been made. And the next chapter was about to begin.",
+    ],
   },
 ];
 
 export const todayNote = {
-  heading: "Today",
-  date: "27 December 2026 · Nandoni Riverview",
-  body: "We are here to celebrate and witness companionship — where a spouse is also a sibling in love.",
-  toast: "Toast to the ones here today and thanks to all for your love, guidance and support throughout our love journey.",
+  heading: "Epilogue \u00B7 The Beginning of Forever",
+  title: "Their Greatest Adventure Yet",
+  paragraphs: [
+    "Every great story has a beginning. Every journey has its defining moments. And every beautiful love story deserves a future.",
+    "Today, Tebogo and Mpho stand together, ready to turn a promise into a marriage and a shared dream into a lifetime.",
+    "The story that began with two separate paths has led to one destination.",
+  ],
+  toast: "This is not the end of their love story. It is the beginning of forever.",
 };
 
 export type ProgramItem = {
