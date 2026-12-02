@@ -77,7 +77,7 @@ export const storyChapters: StoryChapter[] = [
 ];
 
 export const todayNote = {
-  heading: "Epilogue \u00B7 The Beginning of Forever",
+  heading: "Conclusion \u00B7 The Beginning of Forever",
   title: "Their Greatest Adventure Yet",
   paragraphs: [
     "Every great story has a beginning. Every journey has its defining moments. And every beautiful love story deserves a future.",
