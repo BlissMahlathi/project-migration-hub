@@ -229,7 +229,7 @@ export const receptionGroups: ProgramGroup[] = [
       },
       {
         num: "4.3",
-        title: "Vote of Thanks: Dr Masindi Muthambi",
+        title: "Vote of Thanks: Mr E Maluleke",
         note: "\u201CAcknowledgements & Gratitude\u201D",
       },
       {
