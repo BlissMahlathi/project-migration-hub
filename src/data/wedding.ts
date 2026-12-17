@@ -160,7 +160,7 @@ export const receptionGroups: ProgramGroup[] = [
         title: "Messages from the Siblings",
         note: "\u201CWords of wisdom & blessings from our Siblings\u201D",
         lines: [
-          "Mr J Mulamula & Anza AND Mrs M Muzanya & Dr V Muthambi",
+          "Mr J Mulamula & Anza AND Dr V Muthambi",
         ],
       },
       {
@@ -198,7 +198,7 @@ export const receptionGroups: ProgramGroup[] = [
       {
         num: "3.2",
         title:
-          "Welcoming into the Venda Family: Makhadzi MR Nemadzhilili, Makhadzi M Khwashaba & Makhadzi V Makhwathane",
+          "Welcoming into the Venda Family: Mrs M Muzanya, Makhadzi M Khwashaba & Makhadzi V Makhwathane",
         note: "\u201CU tanganedza Makoti: Welcoming the Bride\u201D",
         lines: [
           "The Mashapha Family welcomes Mpho with love and blessings",
@@ -210,7 +210,7 @@ export const receptionGroups: ProgramGroup[] = [
         title: "Messages from Parents",
         note: "\u201CWords of Wisdom & Blessings from our Parents\u201D",
         lines: [
-          "Mhani Ndabezitha Mulamula & Malume Thafeta Shivambu AND Dr RR Mashapha & Wife",
+          "Mhani Ndabezitha Mulamula & Malume Thafeta Shivambu AND Dr RR Mashapha",
         ],
       },
     ],
@@ -229,7 +229,7 @@ export const receptionGroups: ProgramGroup[] = [
       },
       {
         num: "4.3",
-        title: "Vote of Thanks: Mr E Maluleke",
+        title: "Vote of Thanks: Dr Masindi Muthambi",
         note: "\u201CAcknowledgements & Gratitude\u201D",
       },
       {
@@ -238,7 +238,7 @@ export const receptionGroups: ProgramGroup[] = [
       },
       {
         num: "4.5",
-        title: "Closing Prayer: Bishop Nemadzhilili",
+        title: "Closing prayer: Reverend N Maboho",
         note: "\u201CJoin us as we celebrate with food, music, and joy\u201D",
       },
     ],
