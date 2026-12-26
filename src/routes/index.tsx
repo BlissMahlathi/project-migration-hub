@@ -18,6 +18,7 @@ import {
   type ProgramItem,
 } from "@/data/wedding";
 import couplePortrait from "@/assets/couple-portrait.jpg";
+import shammahLogo from "@/assets/shammah-logo.jpeg";
 import venueChapel from "@/assets/venue-chapel.jpg";
 import venueEntrance from "@/assets/venue-entrance.jpg";
 import venueFountain from "@/assets/venue-fountain.jpg";
@@ -359,6 +360,28 @@ function Index() {
               {couple.date} · {couple.venue}
             </p>
           </Reveal>
+          <div className="mt-12 border-t border-secondary/20 pt-8">
+            <img
+              src={shammahLogo}
+              alt="Shammah Innovation Holdings"
+              className="mx-auto h-20 w-20 rounded bg-white object-contain"
+              loading="lazy"
+            />
+            <p className="mt-4 font-body text-xs tracking-[0.16em] text-secondary/75">
+              Website by Shammah Innovation Holdings
+            </p>
+            <div className="mt-3 flex flex-col items-center gap-2 font-body text-sm text-secondary/85 sm:flex-row sm:justify-center sm:gap-6">
+              <a className="transition-colors hover:text-secondary" href="tel:+27655922639">
+                +27655922639
+              </a>
+              <a
+                className="transition-colors hover:text-secondary"
+                href="mailto:shammahinnovation@gmail.com"
+              >
+                shammahinnovation@gmail.com
+              </a>
+            </div>
+          </div>
         </div>
       </footer>
     </main>
