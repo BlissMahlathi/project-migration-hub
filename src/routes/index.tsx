@@ -368,7 +368,7 @@ function Index() {
               loading="lazy"
             />
             <p className="mt-4 font-body text-xs tracking-[0.16em] text-secondary/75">
-              Website by Shammah Innovation Holdings
+              Wedding program by Shammah Innovation Holdings
             </p>
             <div className="mt-3 flex flex-col items-center gap-2 font-body text-sm text-secondary/85 sm:flex-row sm:justify-center sm:gap-6">
               <a className="transition-colors hover:text-secondary" href="tel:+27655922639">
